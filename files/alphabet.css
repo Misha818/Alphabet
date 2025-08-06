@@ -1,0 +1,66 @@
+html, body {
+    background-color: #FAFAFA;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, Times New Roman, Times, serif;
+    font-size: 14px;
+}
+
+#workGround {
+    position: absolute;
+    width: 300px;
+    font-size: 108px;
+    letter-spacing: 10px;
+}
+
+#workGround div {
+    text-align: center;
+}
+
+.settings-bar {
+    height: 50px;
+    background-color: #f7f7f7;
+}
+
+.logo {
+    float: left;
+    margin: 10px 80px 0 50px;
+}
+
+.step-block {
+    width: 250px;
+    float: left;
+    margin-top: 12px;
+}
+
+.step-control-label {
+    float: left;
+}
+
+.step-control {
+    width: 100px;
+    float: right;
+}
+
+
+.button-plus,
+.button-minus {
+    display: block;
+    margin-top: 2px;
+    cursor: pointer;
+}
+
+.button-plus {
+    float: right;
+}
+
+.button-minus {
+    float: left;
+}
+
+.step-field {
+    display: block;
+    width: 40px;
+    margin: 0 auto;
+}
